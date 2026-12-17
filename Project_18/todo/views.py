@@ -53,7 +53,7 @@ def task_delete(request,pk):
         task.delete()
         return redirect('todo:task_list')
 
-    return render(request, 'todo.task_confirm_delete.html' ,{'task':task})
+    return render(request, 'todo/task_confirm_delete.html' ,{'task':task})
 
 def task_toggle(request, pk):
     task = get_object_or_404(Task, pk=pk)
